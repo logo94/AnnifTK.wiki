@@ -10,7 +10,7 @@ python --version
 pip --version
 ```
 
-## Installazione ##
+## Download ##
 Per scaricare l'applicazione localmente premere il tasto verde 'Code' in alto a destra e scegliere il sistema di download preferito, nel caso non si conoscano le opzioni elencate, premere sul tasto 'Download ZIP':
 
 <p align="center">
